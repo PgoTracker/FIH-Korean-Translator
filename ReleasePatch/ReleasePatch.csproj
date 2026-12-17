@@ -1,0 +1,4 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><TargetFramework>net10.0</TargetFramework><OutputType>Exe</OutputType><ImplicitUsings>enable</ImplicitUsings></PropertyGroup>
+  <ItemGroup><Reference Include="$(BepInExDir)/core/Mono.Cecil.dll;$(BepInExDir)/core/Mono.Cecil.Rocks.dll"/></ItemGroup>
+</Project>
